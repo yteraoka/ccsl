@@ -1,5 +1,28 @@
 # Changelog
 
+## [v1.3.2](https://github.com/yteraoka/ccsl/compare/v1.3.1...v1.3.2) - 2026-12-12
+
+- Update dependency goreleaser to v2.20.0 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/52
+- Update jdx/mise-action action to v5.2.7 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/54
+- Update dependency go to v1.27.4 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/55
+- Update dependency goreleaser to v2.20.1 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/56
+- Update dependency goreleaser to v2.20.2 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/57
+- Update jdx/mise-action action to v5.2.8 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/58
+- Update jdx/mise-action action to v5.2.9 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/59
+- Update jdx/mise-action action to v5.2.10 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/60
+- Update actions/create-github-app-token action to v3.4.0 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/61
+- Update dependency goreleaser to v2.20.3 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/62
+- Update jdx/mise-action action to v5.3.0 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/63
+- Update jdx/mise-action action to v5.4.0 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/64
+- Update jdx/mise-action action to v5.5.0 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/65
+- Update dependency goreleaser to v2.20.4 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/66
+- Update dependency goreleaser to v2.20.5 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/67
+- Update jdx/mise-action action to v5.6.0 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/68
+- Update dependency go to v1.27.5 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/69
+- Update dependency golangci-lint to v2.16.0 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/70
+- Update dependency goreleaser to v2.20.6 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/71
+- GitHub Actions の依存を workflow lockfile で固定する by @yteraoka in https://github.com/yteraoka/ccsl/pull/72
+
 ## [v1.3.1](https://github.com/yteraoka/ccsl/compare/v1.3.0...v1.3.1) - 2026-11-03
 
 - Update jdx/mise-action action to v5.1.0 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/29
