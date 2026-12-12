@@ -146,15 +146,19 @@ golangci-lint run
 
 `mise.lock` に各プラットフォームのチェックサムを記録しているので、CI もローカルも同じバイナリを取得します。バージョンを上げるときは `mise.toml` を編集してから `mise lock` を実行してください。
 
-GitHub Actions のアクションは [pinact](https://github.com/suzuki-shunsuke/pinact) でコミット SHA に固定しています。ワークフローを追加・更新したら実行してください。
+GitHub Actions のアクションは [workflow lockfile](https://docs.github.com/en/actions/concepts/security/workflow-dependency-lockfiles) (`.github/workflows/actions.lock`) でコミット SHA に固定しています。ワークフローは `actions/checkout@v7.0.1` のようにタグで書き、実際に実行されるコミットは lockfile に記録されます。ワークフローを追加・更新したら [gh-actions-lock](https://github.com/github/gh-actions-lock) で lockfile を更新してください（lockfile は手で編集しません）。
 
 ```sh
-pinact run
+gh extension install github/gh-actions-lock  # 初回のみ
+gh actions-lock
 ```
+
+lockfile がワークフローと食い違っていると、`actions-lock` ワークフローが CI で失敗します。
 
 ## CI / リリース
 
 - **CI** (`.github/workflows/ci.yml`) — Pull Request と `main` への push で、`go build` / `go vet` / `go test -race -cover`、`golangci-lint run`、そして `goreleaser check` と全プラットフォーム向けのスナップショットビルドを実行します。
+- **actions-lock** (`.github/workflows/actions-lock.yml`) — Pull Request と `main` への push で、`.github/workflows/actions.lock` がワークフローと一致し、固定したコミットが上流で検証できることを `gh actions-lock --verify` で確認します。
 - **tagpr** (`.github/workflows/tagpr.yml`) — `main` への push で [tagpr](https://github.com/Songmu/tagpr) がリリース PR を維持します。マージするとタグが打たれます。
 - **Release** (`.github/workflows/release.yml`) — `v*` のタグを push すると [goreleaser](https://goreleaser.com/) が linux / macOS / Windows の amd64・arm64 向けバイナリをビルドし、GitHub Release を作成します。
 
