@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
 
       # Installs the Go version pinned in mise.toml.
-      - uses: jdx/mise-action@v5.6.0
+      - uses: jdx/mise-action@v5.6.1
 
       - run: go build ./...
       - run: go vet ./...
@@ -28,7 +28,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
 
       # Installs the Go and golangci-lint versions pinned in mise.toml.
-      - uses: jdx/mise-action@v5.6.0
+      - uses: jdx/mise-action@v5.6.1
 
       - run: golangci-lint run --timeout=5m
 
@@ -41,7 +41,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
 
       # Installs the Go and goreleaser versions pinned in mise.toml.
-      - uses: jdx/mise-action@v5.6.0
+      - uses: jdx/mise-action@v5.6.1
 
       - run: goreleaser check
       - run: goreleaser build --snapshot --clean
