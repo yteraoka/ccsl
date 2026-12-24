@@ -1,5 +1,14 @@
 # Changelog
 
+## [v1.3.3](https://github.com/yteraoka/ccsl/compare/v1.3.2...v1.3.3) - 2026-12-24
+
+- Update jdx/mise-action action to v5.6.1 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/73
+- Update jdx/mise-action action to v5.6.2 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/75
+- Update actions/create-github-app-token action to v3.5.0 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/77
+- Update Songmu/tagpr action to v1.22.1 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/76
+- Update dependency goreleaser to v2.20.7 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/78
+- Update jdx/mise-action action to v5.7.0 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/79
+
 ## [v1.3.2](https://github.com/yteraoka/ccsl/compare/v1.3.1...v1.3.2) - 2026-12-12
 
 - Update dependency goreleaser to v2.20.0 by @renovate[bot] in https://github.com/yteraoka/ccsl/pull/52
